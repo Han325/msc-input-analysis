@@ -1,0 +1,163 @@
+[2025-08-08 19:49:14.285] [INFO] ConfigReader - Using stryker.conf.js in the current working directory.
+[2025-08-08 19:49:14.300] [DEBUG] ConfigReader - Loading config stryker.conf.js
+[2025-08-08 19:49:14.311] [DEBUG] PluginLoader - Loading plugins stryker-mocha-framework
+[2025-08-08 19:49:14.318] [DEBUG] PluginLoader - Loading plugins stryker-mocha-runner
+[2025-08-08 19:49:14.432] [DEBUG] Stryker - Using config: {"mutate":["includes/**/*.js","!includes/test/**/*.js"],"logLevel":"debug","fileLogLevel":"off","timeoutMS":5000,"timeoutFactor":1.5,"plugins":["stryker-mocha-framework","stryker-mocha-runner"],"reporter":[],"reporters":["clear-text"],"coverageAnalysis":"off","testRunner":"mocha","mutator":"es5","transpilers":[],"maxConcurrentTestRunners":null,"symlinkNodeModules":true,"port":9234,"thresholds":{"break":null,"high":80,"low":60},"allowConsoleColors":true,"files":["includes/test/e2e.test.js","includes/**/*.js"],"testFramework":"mocha","timeoutMs":10000,"mochaOptions":{"files":["includes/test/**/*.js"]},"configFile":"stryker.conf.js"}
+[2025-08-08 19:49:14.433] [DEBUG] TestFrameworkOrchestrator - The `coverageAnalysis` setting is "off", not hooking into the test framework to achieve performance benefits.
+(node:79595) Warning: DEPRECATED. The "progress-append-only" reporter plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+(node:79595) Warning: DEPRECATED. The "progress" reporter plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+(node:79595) Warning: DEPRECATED. The "dots" reporter plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+(node:79595) Warning: DEPRECATED. The "clear-text" reporter plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+(node:79595) Warning: DEPRECATED. The "event-recorder" reporter plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+(node:79595) Warning: DEPRECATED. The "dashboard" reporter plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+(node:79595) Warning: DEPRECATED. The "es5" mutant-generator plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+(node:79595) Warning: DEPRECATED. The "mocha" test framework plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+(node:79595) Warning: DEPRECATED. The "mocha" config-reader plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+(node:79595) Warning: DEPRECATED. The "mocha" testrunner plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+(node:79595) Warning: DEPRECATED. The "mocha-runner" config-reader plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+(node:79595) Warning: DEPRECATED call to `getLogger('MochaOptionsLoader')` is deprecated. Stryker plugins should use dependency injection to let loggers be injected
+[2025-08-08 19:49:14.660] [INFO] InputFileResolver - Found 55 of 60 file(s) to be mutated.
+[2025-08-08 19:49:14.663] [DEBUG] InputFileResolver - All input files: [
+  "/home/dimeshift-application/includes/test/e2e.test.js",
+  "/home/dimeshift-application/includes/api.js",
+  "/home/dimeshift-application/includes/config.js",
+  "/home/dimeshift-application/includes/demo.js",
+  "/home/dimeshift-application/includes/errors.js",
+  "/home/dimeshift-application/includes/exchange.js",
+  "/home/dimeshift-application/includes/mailer.js",
+  "/home/dimeshift-application/includes/models/authentication.js",
+  "/home/dimeshift-application/includes/models/index.js",
+  "/home/dimeshift-application/includes/models/plan.js",
+  "/home/dimeshift-application/includes/models/transaction.js",
+  "/home/dimeshift-application/includes/models/user.js",
+  "/home/dimeshift-application/includes/models/wallet_access.js",
+  "/home/dimeshift-application/includes/models/wallet.js",
+  "/home/dimeshift-application/includes/routes/exchange/rates.js",
+  "/home/dimeshift-application/includes/routes/i18n/get.js",
+  "/home/dimeshift-application/includes/routes/index.js",
+  "/home/dimeshift-application/includes/routes/plans/del.js",
+  "/home/dimeshift-application/includes/routes/plans/get.js",
+  "/home/dimeshift-application/includes/routes/plans/list.js",
+  "/home/dimeshift-application/includes/routes/plans/post.js",
+  "/home/dimeshift-application/includes/routes/plans/put.js",
+  "/home/dimeshift-application/includes/routes/stats/month.js",
+  "/home/dimeshift-application/includes/routes/stats/week.js",
+  "/home/dimeshift-application/includes/routes/stats/year.js",
+  "/home/dimeshift-application/includes/routes/users/get.js",
+  "/home/dimeshift-application/includes/routes/users/newpassword.js",
+  "/home/dimeshift-application/includes/routes/users/post.js",
+  "/home/dimeshift-application/includes/routes/users/put.js",
+  "/home/dimeshift-application/includes/routes/users/removeaccount.js",
+  "/home/dimeshift-application/includes/routes/users/restore.js",
+  "/home/dimeshift-application/includes/routes/users/signin.js",
+  "/home/dimeshift-application/includes/routes/users/signout.js",
+  "/home/dimeshift-application/includes/routes/users/wallets/list.js",
+  "/home/dimeshift-application/includes/routes/wallets/accesses/del.js",
+  "/home/dimeshift-application/includes/routes/wallets/accesses/list.js",
+  "/home/dimeshift-application/includes/routes/wallets/accesses/post.js",
+  "/home/dimeshift-application/includes/routes/wallets/delete.js",
+  "/home/dimeshift-application/includes/routes/wallets/get.js",
+  "/home/dimeshift-application/includes/routes/wallets/list.js",
+  "/home/dimeshift-application/includes/routes/wallets/plans/list.js",
+  "/home/dimeshift-application/includes/routes/wallets/post.js",
+  "/home/dimeshift-application/includes/routes/wallets/put.js",
+  "/home/dimeshift-application/includes/routes/wallets/stats/month.js",
+  "/home/dimeshift-application/includes/routes/wallets/stats/week.js",
+  "/home/dimeshift-application/includes/routes/wallets/stats/year.js",
+  "/home/dimeshift-application/includes/routes/wallets/transactions/del.js",
+  "/home/dimeshift-application/includes/routes/wallets/transactions/list.js",
+  "/home/dimeshift-application/includes/routes/wallets/transactions/post.js",
+  "/home/dimeshift-application/includes/servers/images_server.js",
+  "/home/dimeshift-application/includes/servers/index_server.js",
+  "/home/dimeshift-application/includes/servers/index.js",
+  "/home/dimeshift-application/includes/servers/minify_server.js",
+  "/home/dimeshift-application/includes/servers/public_server.js",
+  "/home/dimeshift-application/includes/servers/static_file_server.js",
+  "/home/dimeshift-application/includes/test.js",
+  "/home/dimeshift-application/includes/test/planning.test.js",
+  "/home/dimeshift-application/includes/test/stats.test.js",
+  "/home/dimeshift-application/includes/test/stryker.conf.js",
+  "/home/dimeshift-application/includes/test/wallet.test.js"
+]
+[2025-08-08 19:49:14.664] [DEBUG] InputFileResolver - Files to mutate: [
+  "/home/dimeshift-application/includes/api.js",
+  "/home/dimeshift-application/includes/config.js",
+  "/home/dimeshift-application/includes/demo.js",
+  "/home/dimeshift-application/includes/errors.js",
+  "/home/dimeshift-application/includes/exchange.js",
+  "/home/dimeshift-application/includes/mailer.js",
+  "/home/dimeshift-application/includes/models/authentication.js",
+  "/home/dimeshift-application/includes/models/index.js",
+  "/home/dimeshift-application/includes/models/plan.js",
+  "/home/dimeshift-application/includes/models/transaction.js",
+  "/home/dimeshift-application/includes/models/user.js",
+  "/home/dimeshift-application/includes/models/wallet_access.js",
+  "/home/dimeshift-application/includes/models/wallet.js",
+  "/home/dimeshift-application/includes/routes/exchange/rates.js",
+  "/home/dimeshift-application/includes/routes/i18n/get.js",
+  "/home/dimeshift-application/includes/routes/index.js",
+  "/home/dimeshift-application/includes/routes/plans/del.js",
+  "/home/dimeshift-application/includes/routes/plans/get.js",
+  "/home/dimeshift-application/includes/routes/plans/list.js",
+  "/home/dimeshift-application/includes/routes/plans/post.js",
+  "/home/dimeshift-application/includes/routes/plans/put.js",
+  "/home/dimeshift-application/includes/routes/stats/month.js",
+  "/home/dimeshift-application/includes/routes/stats/week.js",
+  "/home/dimeshift-application/includes/routes/stats/year.js",
+  "/home/dimeshift-application/includes/routes/users/get.js",
+  "/home/dimeshift-application/includes/routes/users/newpassword.js",
+  "/home/dimeshift-application/includes/routes/users/post.js",
+  "/home/dimeshift-application/includes/routes/users/put.js",
+  "/home/dimeshift-application/includes/routes/users/removeaccount.js",
+  "/home/dimeshift-application/includes/routes/users/restore.js",
+  "/home/dimeshift-application/includes/routes/users/signin.js",
+  "/home/dimeshift-application/includes/routes/users/signout.js",
+  "/home/dimeshift-application/includes/routes/users/wallets/list.js",
+  "/home/dimeshift-application/includes/routes/wallets/accesses/del.js",
+  "/home/dimeshift-application/includes/routes/wallets/accesses/list.js",
+  "/home/dimeshift-application/includes/routes/wallets/accesses/post.js",
+  "/home/dimeshift-application/includes/routes/wallets/delete.js",
+  "/home/dimeshift-application/includes/routes/wallets/get.js",
+  "/home/dimeshift-application/includes/routes/wallets/list.js",
+  "/home/dimeshift-application/includes/routes/wallets/plans/list.js",
+  "/home/dimeshift-application/includes/routes/wallets/post.js",
+  "/home/dimeshift-application/includes/routes/wallets/put.js",
+  "/home/dimeshift-application/includes/routes/wallets/stats/month.js",
+  "/home/dimeshift-application/includes/routes/wallets/stats/week.js",
+  "/home/dimeshift-application/includes/routes/wallets/stats/year.js",
+  "/home/dimeshift-application/includes/routes/wallets/transactions/del.js",
+  "/home/dimeshift-application/includes/routes/wallets/transactions/list.js",
+  "/home/dimeshift-application/includes/routes/wallets/transactions/post.js",
+  "/home/dimeshift-application/includes/servers/images_server.js",
+  "/home/dimeshift-application/includes/servers/index_server.js",
+  "/home/dimeshift-application/includes/servers/index.js",
+  "/home/dimeshift-application/includes/servers/minify_server.js",
+  "/home/dimeshift-application/includes/servers/public_server.js",
+  "/home/dimeshift-application/includes/servers/static_file_server.js",
+  "/home/dimeshift-application/includes/test.js"
+]
+[2025-08-08 19:49:14.668] [INFO] InitialTestExecutor - Starting initial test run. This may take a while.
+[2025-08-08 19:49:14.675] [DEBUG] Sandbox - Creating a sandbox for files in /home/dimeshift-application/.stryker-tmp/sandbox452369
+[2025-08-08 19:49:14.700] [DEBUG] Sandbox - Creating test runner 0 using settings {port: 9234}
+[2025-08-08 19:49:15.573] [ERROR] TestRunnerChildProcessAdapter - (node:79605) Warning: DEPRECATED. The "mocha" test framework plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+
+[2025-08-08 19:49:15.574] [ERROR] TestRunnerChildProcessAdapter - (node:79605) Warning: DEPRECATED. The "mocha" config-reader plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+
+[2025-08-08 19:49:15.574] [ERROR] TestRunnerChildProcessAdapter - (node:79605) Warning: DEPRECATED. The "mocha" testrunner plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+
+[2025-08-08 19:49:15.574] [ERROR] TestRunnerChildProcessAdapter - (node:79605) Warning: DEPRECATED. The "mocha-runner" config-reader plugin is registered with the deprecated "Factory" api. You might need to update your plugins. If you are the plugin creator, please see https://github.com/stryker-mutator/stryker-handbook/blob/master/stryker/api/plugins.md
+(node:79605) Warning: DEPRECATED call to `getLogger('MochaTestRunner')` is deprecated. Stryker plugins should use dependency injection to let loggers be injected
+
+[2025-08-08 19:49:15.585] [DEBUG] TimeoutDecorator - Starting timeout timer (300000 ms) for a test run
+[2025-08-08 19:49:17.196] [ERROR] TestRunnerChildProcessAdapter - (node:79605) Warning: DEPRECATED call to `getLogger('StrykerMochaReporter')` is deprecated. Stryker plugins should use dependency injection to let loggers be injected
+
+[2025-08-08 19:49:17.482] [ERROR] InitialTestExecutor - One or more tests failed in the initial test run:
+	Dimeshift Wallet and Navigation E2E Test "before all" hook
+		ECONNREFUSED connect ECONNREFUSED 172.18.0.3:4444
+[2025-08-08 19:49:17.484] [ERROR] StrykerCli - an error occurred Error: There were failed tests in the initial test run.
+    at InitialTestExecutor.validateResult (/home/dimeshift-application/node_modules/stryker/src/process/InitialTestExecutor.js:111:27)
+    at InitialTestExecutor.<anonymous> (/home/dimeshift-application/node_modules/stryker/src/process/InitialTestExecutor.js:44:30)
+    at step (/home/dimeshift-application/node_modules/tslib/tslib.js:133:27)
+    at Object.next (/home/dimeshift-application/node_modules/tslib/tslib.js:114:57)
+    at fulfilled (/home/dimeshift-application/node_modules/tslib/tslib.js:104:62)
+    at process._tickCallback (internal/process/next_tick.js:109:7)
